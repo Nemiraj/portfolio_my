@@ -1,0 +1,66 @@
+export const projects = [
+  {
+    id: '1',
+    category: 'AI & Full Stack',
+    filter: 'ai',
+    title: 'AI Research-Based Image Generator',
+    description:
+      'Full-stack AI image generation platform that automatically researches prompts, fetches reference visuals, and generates enhanced images in cinematic, artistic, realistic, and professional styles.',
+    image: '/images/projects/github-ai-image-gen.jpg',
+    technologies: ['Next.js', 'TypeScript', 'Python', 'AI APIs', 'Tailwind CSS'],
+    githubUrl: 'https://github.com/Nemiraj/image_genaration_frontend',
+    backendUrl: 'https://github.com/Nemiraj/image_genration_backend',
+    liveUrl: 'https://github.com/Nemiraj/image_genaration_frontend',
+  },
+  {
+    id: '2',
+    category: 'Full Stack Delivery App',
+    filter: 'fullstack',
+    title: 'FoodRush — Food Ordering Platform',
+    description:
+      'End-to-end food ordering application with animated menu browsing, Zustand state management, JWT authentication, and a Node.js + Express + MongoDB REST API backend.',
+    image: '/images/projects/github-foodrush.jpg',
+    technologies: ['React', 'Node.js', 'Express', 'MongoDB', 'Zustand', 'JWT'],
+    githubUrl: 'https://github.com/Nemiraj/food-orderingfrontend',
+    backendUrl: 'https://github.com/Nemiraj/food-orderingbackend',
+    liveUrl: 'https://food-orderingfrontend.vercel.app',
+  },
+  {
+    id: '3',
+    category: 'Full Stack Booking App',
+    filter: 'fullstack',
+    title: 'Movie Ticket Booking System',
+    description:
+      'Online movie ticket booking platform built with a React frontend and a containerized Django REST backend featuring showtime browsing, interactive seat selection, and booking management.',
+    image: '/images/projects/github-movie-booking.jpg',
+    technologies: ['React', 'Django', 'Python', 'REST API', 'Docker'],
+    githubUrl: 'https://github.com/Nemiraj/moviebooking',
+    backendUrl: 'https://github.com/Nemiraj/moviebooking-backend',
+    liveUrl: 'https://moviebooking-black.vercel.app',
+  },
+  {
+    id: '4',
+    category: 'Web Platform',
+    filter: 'web',
+    title: 'Real Estate Property Portal',
+    description:
+      'Modern real estate listing and property discovery web application featuring dynamic search, detailed property views, and responsive database-backed property listings.',
+    image: '/images/projects/github-real-estate.jpg',
+    technologies: ['React', 'JavaScript', 'Node.js', 'REST API', 'CSS'],
+    githubUrl: 'https://github.com/Nemiraj/real_estate',
+    liveUrl: 'https://real-estate-olive-nu.vercel.app',
+  },
+  {
+    id: '5',
+    category: 'MERN Management System',
+    filter: 'fullstack',
+    title: 'Student Management System',
+    description:
+      'Full-stack student records and administration platform built with React, Express, and MongoDB featuring complete CRUD workflows, search, and Excel (XLSX) spreadsheet export.',
+    image: '/images/projects/github-student-mgmt.jpg',
+    technologies: ['React', 'Node.js', 'Express', 'MongoDB', 'XLSX'],
+    githubUrl: 'https://github.com/Nemiraj/Studentsmanagementfrontend',
+    backendUrl: 'https://github.com/Nemiraj/Studentsmanagementbackend',
+    liveUrl: 'https://studentsmanagementfrontend.vercel.app',
+  },
+];
